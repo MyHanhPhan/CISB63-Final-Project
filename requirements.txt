@@ -1,0 +1,19 @@
+# Core Data Analysis & Visualization
+pandas
+numpy
+matplotlib
+
+# Natural Language Processing & Machine Learning
+nltk
+scikit-learn
+sentence-transformers
+transformers
+torch
+
+# LLM Integration & Interactive App UI
+streamlit
+
+
+# Document Processing & Utilities
+pymupdf
+
