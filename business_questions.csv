@@ -1,0 +1,21 @@
+﻿QuestionID,Question,Intent
+BQ01,How much revenue did we earn in the United Kingdom?,revenue_by_country
+BQ02,Show total sales in France.,revenue_by_country
+BQ03,Which country generated the highest revenue?,revenue_by_country
+BQ04,Which product generated the most revenue?,top_products
+BQ05,List the five best-selling products by revenue.,top_products
+BQ06,What are our highest revenue product descriptions?,top_products
+BQ07,What is the total sales revenue?,total_revenue
+BQ08,Calculate total revenue across all transactions.,total_revenue
+BQ09,How many units did we sell?,total_quantity
+BQ10,What is our overall quantity sold?,total_quantity
+BQ11,How many transactions came from each country?,orders_by_country
+BQ12,Show transaction counts by country.,orders_by_country
+BQ13,Find product descriptions containing HEART.,product_search
+BQ14,Search for products with the word SET.,product_search
+BQ15,What is the average unit price?,average_price
+BQ16,Calculate the mean item price in the dataset.,average_price
+BQ17,Compare sales revenue by country.,revenue_by_country
+BQ18,Which products are our top performers?,top_products
+BQ19,What is total revenue in pounds?,total_revenue
+BQ20,Which countries appear in the dataset?,orders_by_country
