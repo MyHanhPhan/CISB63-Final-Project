@@ -50,7 +50,7 @@ The project uses the **retail_sales.csv** and **business_question.csv** dataset 
 
 ## Tools:
 1.	Jupyter Notebook
-2.	Libraries (will be introduced detail in jupyter notebook file
+2.	Libraries (will be introduced detail in jupyter notebook file)
 3.	“sentence-transformers/all-MiniLM-L6-v2” embedding model
 4.	“Qwen/Qwen2.5-0.5B-Instruct” LLM
 5.	Ollama to run a local language model
